@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment | Serenity Wellness Studio</title>
+  <meta name="description" content="Book your free trial class or appointment at Serenity Wellness Studio. Choose your service, preferred date and time, and we'll confirm via email.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <header class="header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">Serenity<span>Wellness</span></a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="booking.html" class="nav-cta active">Book Now</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Book Your Appointment</h1>
+      <p class="breadcrumb"><a href="index.html">Home</a> / Booking</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div style="max-width: 700px; margin: 0 auto;">
+        <div class="section-title reveal">
+          <h2>Schedule Your Visit</h2>
+          <p>Fill out the form below and our team will confirm your appointment within a few hours.</p>
+          <div class="underline"></div>
+        </div>
+
+        <div class="form-card reveal">
+          <div class="form-success" id="bookingSuccess"></div>
+
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookingName">Full Name *</label>
+                <input type="text" id="bookingName" name="bookingName" placeholder="Enter your full name">
+                <span class="error-message">Please enter your full name</span>
+              </div>
+              <div class="form-group">
+                <label for="bookingEmail">Email Address *</label>
+                <input type="email" id="bookingEmail" name="bookingEmail" placeholder="you@example.com">
+                <span class="error-message">Please enter a valid email address</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookingPhone">Phone Number *</label>
+                <input type="tel" id="bookingPhone" name="bookingPhone" placeholder="+91 98765 43210">
+                <span class="error-message">Please enter a valid phone number</span>
+              </div>
+              <div class="form-group">
+                <label for="bookingService">Select Service *</label>
+                <select id="bookingService" name="bookingService">
+                  <option value="">-- Choose a service --</option>
+                  <option value="personal-training">Personal Training</option>
+                  <option value="yoga">Yoga &amp; Meditation</option>
+                  <option value="hiit">Group HIIT Class</option>
+                  <option value="nutrition">Nutrition Consultation</option>
+                  <option value="physiotherapy">Physiotherapy &amp; Recovery</option>
+                  <option value="free-trial">Free Trial Session</option>
+                </select>
+                <span class="error-message">Please select a service</span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="bookingDate">Preferred Date *</label>
+                <input type="date" id="bookingDate" name="bookingDate">
+                <span class="error-message">Please select a valid future date</span>
+              </div>
+              <div class="form-group">
+                <label for="bookingTime">Preferred Time *</label>
+                <select id="bookingTime" name="bookingTime">
+                  <option value="">-- Choose a time slot --</option>
+                  <option value="06:00 AM">06:00 AM</option>
+                  <option value="08:00 AM">08:00 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="04:00 PM">04:00 PM</option>
+                  <option value="06:00 PM">06:00 PM</option>
+                  <option value="08:00 PM">08:00 PM</option>
+                </select>
+                <span class="error-message">Please select a preferred time</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="bookingNotes">Additional Notes (optional)</label>
+              <textarea id="bookingNotes" name="bookingNotes" placeholder="Any specific goals, injuries, or preferences we should know about?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="background: var(--color-primary); color: var(--color-white); width: 100%;">Confirm Booking</button>
+          </form>
+        </div>
+
+        <div class="contact-info-card reveal" style="margin-top: 24px; text-align: center;">
+          <p>Prefer to talk directly? Call us at <strong>+91 98765 43210</strong> or message us on <a href="https://wa.me/919876543210" target="_blank" rel="noopener" style="color: var(--color-primary); font-weight: 600;">WhatsApp</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Serenity Wellness Studio</h3>
+          <p>Your neighborhood destination for fitness, yoga, and holistic wellness in the heart of Bengaluru.</p>
+          <div class="social-icons">
+            <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">ig</a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter">tw</a>
+            <a href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Working Hours</h3>
+          <p>Monday – Saturday: 6:00 AM – 10:00 PM</p>
+          <p>Sunday: 7:00 AM – 8:00 PM</p>
+          <p>Public Holidays: 8:00 AM – 6:00 PM</p>
+        </div>
+        <div class="footer-col">
+          <h3>Contact Info</h3>
+          <p>123, 100 Feet Road, Indiranagar, Bengaluru, Karnataka 560038</p>
+          <p>+91 98765 43210</p>
+          <p>hello@serenitywellness.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Serenity Wellness Studio. All rights reserved. | Designed &amp; Developed as a Web Development Project</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
